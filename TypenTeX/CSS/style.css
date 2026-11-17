@@ -211,18 +211,8 @@ section { max-width: 1080px; margin: 0 auto; padding: 88px 24px 0; }
 .terminal .dim { color: #8b949e; }
 
 /* ── 下载 ── */
-.download-box {
-  background: linear-gradient(135deg, #1a1a2e 0%, #2d2d4e 100%);
-  color: #fff; border-radius: 24px;
-  padding: 56px 40px; text-align: center;
-}
-.download-box h2 { font-size: clamp(24px, 4vw, 34px); margin-bottom: 12px; }
-.download-box p { color: #b6bac5; margin-bottom: 30px; }
-.download-box .btn-primary { background: #fff; color: var(--ink); }
-.download-box .btn-ghost { border-color: #4b4b6e; background: transparent; color: #e5e7eb; }
-.req { margin-top: 22px; font-size: 13px; color: #8b949e; font-family: var(--mono); }
 .download-grid {
-  display: grid; gap: 16px; margin-top: 24px;
+  display: grid; gap: 16px;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
 }
 .dl-card {
@@ -233,12 +223,18 @@ section { max-width: 1080px; margin: 0 auto; padding: 88px 24px 0; }
 .dl-card h3 { font-size: 17px; margin-bottom: 6px; color: #fff; }
 .dl-card p { font-size: 13px; color: #8b949e; margin: 0 0 0; }
 .dl-card.soon { border-style: dashed; }
+.dl-card.avail {
+  background: linear-gradient(135deg, #1a1a2e 0%, #2d2d4e 100%);
+  border-color: #5a5a8e;
+}
+.dl-card.avail .btn-primary { background: #fff; color: var(--ink); margin-top: 14px; }
 .dl-card .soon-tag {
   display: inline-block; margin-top: 14px;
   font-size: 12px; font-family: var(--mono);
   color: #b6bac5; border: 1px solid #4b4b6e; border-radius: 999px;
   padding: 4px 16px;
 }
+.btn-sm { padding: 9px 22px; font-size: 14px; border-radius: 10px; }
 
 /* ── 关于 ── */
 .about-card {
