@@ -221,6 +221,24 @@ section { max-width: 1080px; margin: 0 auto; padding: 88px 24px 0; }
 .download-box .btn-primary { background: #fff; color: var(--ink); }
 .download-box .btn-ghost { border-color: #4b4b6e; background: transparent; color: #e5e7eb; }
 .req { margin-top: 22px; font-size: 13px; color: #8b949e; font-family: var(--mono); }
+.download-grid {
+  display: grid; gap: 16px; margin-top: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+.dl-card {
+  background: rgba(26,26,46,.55);
+  border: 1px solid #3a3a5e; border-radius: 16px;
+  padding: 30px 20px; text-align: center; color: #e5e7eb;
+}
+.dl-card h3 { font-size: 17px; margin-bottom: 6px; color: #fff; }
+.dl-card p { font-size: 13px; color: #8b949e; margin: 0 0 0; }
+.dl-card.soon { border-style: dashed; }
+.dl-card .soon-tag {
+  display: inline-block; margin-top: 14px;
+  font-size: 12px; font-family: var(--mono);
+  color: #b6bac5; border: 1px solid #4b4b6e; border-radius: 999px;
+  padding: 4px 16px;
+}
 
 /* ── 关于 ── */
 .about-card {
