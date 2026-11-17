@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TypenTeX — Android 上的离线 LaTeX 编辑器</title>
+  <meta name="description" content="TypenTeX：基于 Flutter + Tectonic 的 Android 离线 LaTeX 编辑器，分屏实时预览、语法高亮、完全离线编译。" />
+  <link rel="icon" type="image/png" sizes="64x64" href="image/favicon.png" />
+  <link rel="apple-touch-icon" href="image/apple-touch-icon.png" />
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <span class="brand"><a class="logo" href="#"><img class="logo-ico" src="image/app_icon.png" alt="TypenTeX 图标" />TypenTeX</a><span class="ver ver-link">v0.0.2</span></span>
+    <ul class="nav-links">
+      <li><a href="#features">功能</a></li>
+      <li><a href="#quickstart">上手</a></li>
+      <li><a href="#download">下载</a></li>
+      <li><a href="#about">关于</a></li>
+      <li><a href="#legal">版权</a></li>
+    </ul>
+    <a class="gh-chip" href="https://github.com/Both-Edward/TypenTeX" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+      GitHub
+    </a>
+  </div>
+</nav>
+
+<!-- ═══ Hero ═══ -->
+<header class="hero">
+  <span class="badge"><span class="dot"></span> <span class="ver-link">v0.0.3</span> · Android · 本地编译</span>
+  <h1>在你的平板上，<br/>随时随地编写 <span class="tex">TeX</span></h1>
+  <p class="sub">TypenTeX 是一款多平台原生 LaTeX 编辑器：Tectonic 引擎完全离线编译，写完即编译，分屏实时预览 PDF。内置 AI Agent，大大降低您编辑 LaTeX 的门槛。</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" id="dl-apk" href="https://github.com/Both-Edward/TypenTeX/releases/latest" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      为 Android Pad 下载
+    </a>
+  </div>
+  <div class="cta-row" style="margin-bottom:8px">
+    <span class="btn btn-disabled">为 iPad 下载（即将推出）</span>
+    <span class="btn btn-disabled">为 HarmonyOS Pad 下载（即将推出）</span>
+    <span class="btn btn-disabled">为 Windows 下载（即将推出）</span>
+    <span class="btn btn-disabled">为 macOS 下载（即将推出）</span>
+    <span class="btn btn-disabled">为 HarmonyOS PC 下载（即将推出）</span>
+    <span class="btn btn-disabled">为 Linux 下载（即将推出）</span>
+  </div>
+  <div class="shot-wrap reveal">
+    <img src="image/app_ui_hero.png" alt="TypenTeX 应用界面：左侧文件树，中间代码编辑器，右侧 PDF 实时预览" />
+  </div>
+</header>
+
+<!-- ═══ 功能 ═══ -->
+<section id="features">
+  <div class="sec-tag reveal">Features</div>
+  <h2 class="sec-title reveal">为「随时写点东西」而生</h2>
+  <p class="sec-desc reveal">不需要折腾环境，你负责写，AI负责兜底。</p>
+  <div class="grid">
+    <div class="card reveal">
+      <div class="ico">&#129302;</div>
+      <h3>AI Agent 助理</h3>
+      <p>内置 AI Agent，能读写你的项目文件、解释报错、修改公式与表格，用对话就能完成排版调试，大大降低编辑 LaTeX 的门槛。</p>
+    </div>
+    <div class="card reveal">
+      <div class="ico">&#9889;</div>
+      <h3>完全离线编译</h3>
+      <p>内置 <code>Tectonic</code> 引擎，编译全程在本地完成。飞机上、地铁里，没有网络也能出 PDF。</p>
+    </div>
+    <div class="card reveal">
+      <div class="ico">&#128196;</div>
+      <h3>分屏实时预览</h3>
+      <p>编辑器与 PDF 预览左右分屏，编译完成自动刷新；支持页码显示与 25%~200% 缩放。</p>
+    </div>
+    <div class="card reveal">
+      <div class="ico">&#10064;</div>
+      <h3>可拖拽分栏</h3>
+      <p>文件树、编辑器、日志、PDF 四个区域的比例随手拖动调整，横屏平板上空间利用拉满。</p>
+    </div>
+    <div class="card reveal">
+      <div class="ico">&#127752;</div>
+      <h3>语法高亮</h3>
+      <p>LaTeX 命令、数学环境、注释分色渲染，长文写作时结构一目了然。</p>
+    </div>
+    <div class="card reveal">
+      <div class="ico">&#8600;</div>
+      <h3>软换行 + 行号</h3>
+      <p>超宽内容自动折行、行号精确对齐，配合纵向滚动条定位，读长段落不迷路。</p>
+    </div>
+    <div class="card reveal">
+      <div class="ico">&#20013;</div>
+      <h3>中文友好</h3>
+      <p>UTF-8 原生支持，配合 <code>ctex</code> 宏包直接写中文文档，无需额外配置。</p>
+    </div>
+    <div class="card reveal">
+      <div class="ico">&#8635;</div>
+      <h3>应用内更新</h3>
+      <p>菜单里一键检查 GitHub 发布页的新版本，无需自己比对版本号。</p>
+    </div>
+    <div class="card reveal">
+      <div class="ico">&#128274;</div>
+      <h3>本地隐私</h3>
+      <p>本地编译，本地保存：文档与编译产物都留在你的设备上，不采集使用数据。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 快速上手 ═══ -->
+<section id="quickstart">
+  <div class="sec-tag reveal">Quick Start</div>
+  <h2 class="sec-title reveal">三步开始第一篇文档</h2>
+  <p class="sec-desc reveal">首次编译会自动下载 Tectonic 默认宏包集，之后便是纯离线编译。</p>
+  <div class="steps">
+    <div class="step reveal">
+      <div>
+        <h3>下载并安装 APK</h3>
+        <p>从 GitHub Releases 下载最新 APK，安装时允许「安装未知应用」即可。</p>
+      </div>
+    </div>
+    <div class="step reveal">
+      <div>
+        <h3>打开 .tex 文件</h3>
+        <p>内置示例文档，也可打开设备上任意 LaTeX 工程；左侧文件树自由切换。</p>
+      </div>
+    </div>
+    <div class="step reveal">
+      <div>
+        <h3>点击「编译」</h3>
+        <p>右侧即刻呈现 PDF 预览；编译日志实时显示在编辑器下方，出错一眼定位，或者AI帮你修改。</p>
+      </div>
+    </div>
+  </div>
+  <div class="terminal reveal">
+    <div class="head"><span class="d-r"></span><span class="d-y"></span><span class="d-g"></span></div>
+    <div><span class="dim">$</span> 在 TypenTeX 中打开 main.tex</div>
+    <div><span class="g">[ 0.0s]</span> 读取源文件 …</div>
+    <div><span class="y">[ 1.0s]</span> Tectonic 引擎编译中 …</div>
+    <div><span class="g">[ 1.0s]</span> PDF 已保存 ✓ 预览已更新</div>
+  </div>
+</section>
+
+<!-- ═══ 下载 ═══ -->
+<section id="download">
+  <div class="sec-tag reveal">Download</div>
+  <h2 class="sec-title reveal">现在就试试</h2>
+  <p class="sec-desc reveal">免费下载、无广告，文档只留在本机。发布页提供所有历史版本。</p>
+  <div class="download-box reveal">
+    <h2>TypenTeX for Android</h2>
+    <p>当前版本 <span class="ver-link">v0.0.2</span> · 建议 Android 10 及以上 · 仅限平板使用</p>
+    <div class="cta-row tight">
+      <a class="btn btn-primary" href="https://github.com/Both-Edward/TypenTeX/releases/latest" target="_blank" rel="noopener">为 Android Pad 下载</a>
+    </div>
+    <div class="cta-row tight" style="margin-top:14px">
+      <span class="btn btn-disabled">为 iPad 下载（即将推出）</span>
+      <span class="btn btn-disabled">为 HarmonyOS Pad 下载（即将推出）</span>
+      <span class="btn btn-disabled">为 Windows 下载（即将推出）</span>
+      <span class="btn btn-disabled">为 macOS 下载（即将推出）</span>
+      <span class="btn btn-disabled">为 HarmonyOS PC 下载（即将推出）</span>
+      <span class="btn btn-disabled">为 Linux 下载（即将推出）</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 关于 ═══ -->
+<section id="about">
+  <div class="sec-tag reveal">About</div>
+  <h2 class="sec-title reveal">关于作者</h2>
+  <p class="sec-desc reveal">一名喜欢折腾的个人开发者。</p>
+  <div class="about-card reveal">
+    <div class="avatar">E</div>
+    <div class="about-body">
+      <h3>Edward Holmes</h3>
+      <div class="role">TypenTeX 作者 · 独立开发者</div>
+      <p>苦于平板办公一直没有一个好用的 LaTeX 编译器，索性自己写一个：本地编译、即时预览、离线可用。</p>
+      <p>相信平板不该只是一块看文档的屏幕——接下来会把 TypenTeX 带到 iPadOS、HarmonyOS Pad、Windows、Linux、macOS 和 HarmonyOS PC。平时活跃于技术社区，欢迎来 GitHub 找我。</p>
+      <div class="gh-links">
+        <a class="gh-chip" href="https://github.com/Edward-Holmes" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          @Edward-Holmes
+        </a>
+        <a class="gh-chip" href="https://github.com/Edward-EH-Holmes" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          @Edward-EH-Holmes
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 版权与许可 ═══ -->
+<section id="legal">
+  <div class="sec-tag reveal">Legal</div>
+  <h2 class="sec-title reveal">版权与许可</h2>
+  <p class="sec-desc reveal">TypenTeX 为专有软件，版权所有，保留一切权利；随包分发的第三方组件仍适用其各自的原始许可。</p>
+  <div class="legal-grid">
+    <div class="legal-card reveal">
+      <h3>软件版权</h3>
+      <p>TypenTeX 的安装包、界面设计、图标与文档均为专有软件，Copyright &copy; 2026 TypenTeX. All rights reserved.</p>
+      <p>除法律强制允许的情形外，未经著作权人事先书面许可，不得复制、分发、修改、反向工程或以其他方式利用本软件。从本页或发布页下载的原始安装包可直接安装使用。</p>
+      <div class="legal-links">
+        <a href="licenses.html">许可与声明</a>
+        <a href="LICENSE.txt">完整许可条款</a>
+      </div>
+    </div>
+    <div class="legal-card reveal">
+      <h3>第三方组件</h3>
+      <p>本软件内含 Tectonic（XeTeX 引擎）、Flutter、pdfx、flutter_code_editor 等第三方组件，均以 MIT、Apache-2.0、BSD 等许可证分发。</p>
+      <p>各组件的版权归其作者所有，其许可条款不因本软件的专有许可而改变。完整清单与许可证原文随安装包分发，也可在此查看。</p>
+      <div class="legal-links">
+        <a href="third_party_notices.html">组件清单</a>
+        <a href="third_party_licenses.txt">许可证原文</a>
+      </div>
+    </div>
+    <div class="legal-card reveal">
+      <h3>隐私</h3>
+      <p>本地编译，本地保存：无统计埋点、无广告 SDK。</p>
+      <p>「检查更新」「首次编译下载宏包」以及你主动使用的 AI 助理会联网，且均由你触发。明细见隐私说明。</p>
+      <div class="legal-links">
+        <a href="privacy.html">隐私说明</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-links">
+    <a href="https://github.com/Both-Edward/TypenTeX" target="_blank" rel="noopener">GitHub 仓库</a>
+    <a href="https://github.com/Both-Edward/TypenTeX/releases" target="_blank" rel="noopener">Releases</a>
+    <a href="licenses.html">许可与声明</a>
+    <a href="privacy.html">隐私说明</a>
+    <a href="https://both-edward.github.io/Cutepetit/">Cutepetit</a>
+  </div>
+  <div class="mono">© 2026 TypenTeX · All rights reserved.</div>
+  <div class="ft-note">TypenTeX 为专有软件；内置的 Tectonic、Flutter 等第三方组件版权归其各自作者所有，详见<a href="licenses.html">许可与声明</a>。</div>
+</footer>
+
+<script src="JavaScript/main.js"></script>
+</body>
+</html>
