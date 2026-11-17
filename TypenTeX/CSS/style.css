@@ -126,6 +126,10 @@ nav {
   border: 1.5px solid var(--line); background: var(--surface); color: var(--ink);
 }
 .btn svg { width: 18px; height: 18px; }
+.btn-disabled {
+  border: 1.5px dashed var(--line); background: transparent; color: var(--ink);
+  opacity: .55; cursor: not-allowed; pointer-events: none;
+}
 
 /* 截图展示 */
 .shot-wrap {
