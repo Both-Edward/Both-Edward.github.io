@@ -31,7 +31,7 @@
 <main class="doc">
   <a class="back" href="index.html">&larr; 返回首页</a>
   <h1>隐私说明</h1>
-  <div class="doc-sub">更新日期：2026-11-08 · 适用于 TypenTeX Android 版</div>
+  <div class="doc-sub">更新日期：2026-11-19 · 适用于 TypenTeX Android 版</div>
 
   <p>TypenTeX 是一款 LaTeX 编辑器，<strong>本地编译，本地保存</strong>。下面逐项说明应用会接触到哪些数据，以及联网发生在什么时候。</p>
 
@@ -49,7 +49,7 @@
     </thead>
     <tbody>
       <tr><td>项目文件</td><td>你通过系统文件选择器授权的目录</td><td>编辑、编译、重命名、移动</td></tr>
-      <tr><td><code>page_info.txt</code></td><td>项目根目录（可自行删除）</td><td>记住 PDF 阅读位置（页码、缩放、页内位置）</td></tr>
+      <tr><td><code>page_info_*.txt</code></td><td>项目目录内的 <code>typentex_file/</code> 工作目录（可自行删除）</td><td>记住 PDF 阅读位置（页码、缩放、页内位置）</td></tr>
       <tr><td>编译日志</td><td>应用内显示，不外传</td><td>排查编译错误</td></tr>
       <tr><td>宏包缓存</td><td>应用私有目录</td><td>避免重复下载，支持离线编译</td></tr>
     </tbody>
@@ -78,7 +78,7 @@
   <h2>五、数据留存与删除</h2>
   <ul>
     <li>所有数据都在你的设备上，卸载应用后应用私有目录（含宏包缓存）随之删除；</li>
-    <li>项目目录内的文件（含 <code>page_info.txt</code>）由你自行管理，卸载应用不会删除它们；</li>
+    <li>项目目录内的文件（含 <code>typentex_file/</code> 工作目录）由你自行管理，卸载应用不会删除它们；</li>
     <li>由于不收集任何数据，不存在「向开发者申请删除个人数据」的情形。</li>
   </ul>
 
