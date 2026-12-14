@@ -51,7 +51,7 @@ const LANG_BUNDLES = {
     "hero_src_btn": "View Project",
     "hero_version_loading": "Fetching latest version…",
     "divider": "",
-    "feat_tag": "✨ Features",
+    "feat_tag": "Features",
     "feat_title": "Your desktop, more delightful with it",
     "feat_lead": "Cutepetit brings cute anime characters to your desktop, keeping you company while you work, study, or just relax.",
     "feat_1_name": "Animated Pet Sprite",
@@ -74,7 +74,7 @@ const LANG_BUNDLES = {
     "feat_9_desc": "Manage multiple pet characters at once — switch, add, or remove them freely.",
     "feat_10_name": "LM Studio AI Chat",
     "feat_10_desc": "Connect to LM Studio as a local AI proxy — chat with your pet and customize its personality to make it truly yours.",
-    "install_tag": "📦 Installation",
+    "install_tag": "Installation",
     "install_title": "Get started in a few steps",
     "install_lead": "No complex setup required — just download and run.",
     "step_1_title": "Download the latest Release",
@@ -85,7 +85,7 @@ const LANG_BUNDLES = {
     "step_3_desc": "After launch the pet appears on your desktop. Right-click it to open the menu and adjust size, speed, pets, and more.",
     "step_4_title": "Enjoy your new desktop buddy!",
     "step_4_desc": "Enable mouse follow, open the music player, or import your own GIF to create a custom character.",
-    "dl_title": "✨ Download Now",
+    "dl_title": "Download Now",
     "dl_sub": "Get the latest stable release from GitHub Releases",
     "dl_btn_latest": "Get it on GitHub Releases",
     "dl_btn_history": "All Release History",
@@ -95,7 +95,7 @@ const LANG_BUNDLES = {
     "dl_meta": "Distributed via GitHub Releases · MIT License",
     "foot_feedback": "Feedback",
     "foot_changelog": "Changelog",
-    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · Open Source on GitHub · はちみーをなめると〜"
+    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · はちみーをなめると〜"
   },
   "zh-CN": {
     "lang": "zh-CN",
@@ -110,7 +110,7 @@ const LANG_BUNDLES = {
     "hero_dl_btn": "立即下载",
     "hero_src_btn": "查看项目",
     "hero_version_loading": "正在获取最新版本…",
-    "feat_tag": "✨ 功能特性",
+    "feat_tag": "功能特性",
     "feat_title": "你的桌面，有它更有趣",
     "feat_lead": "Cutepetit 让可爱的二次元角色住进你的电脑桌面，伴你工作、学习、摸鱼。",
     "feat_1_name": "动态宠物精灵",
@@ -133,7 +133,7 @@ const LANG_BUNDLES = {
     "feat_9_desc": "同时管理多个宠物角色，随时切换、删除或新增，热闹非凡。",
     "feat_10_name": "LM Studio AI 对话",
     "feat_10_desc": "接入 LM Studio 作为本地 AI 代理，与宠物实时对话，还可自定义宠物性格，让小可爱真正属于你。",
-    "install_tag": "📦 安装指南",
+    "install_tag": "安装指南",
     "install_title": "几步即可开始",
     "install_lead": "无需复杂配置，下载即用。",
     "step_1_title": "下载最新 Release",
@@ -144,7 +144,7 @@ const LANG_BUNDLES = {
     "step_3_desc": "程序启动后宠物出现在桌面上，右键点击宠物打开菜单，即可调整大小、速度、切换宠物等。",
     "step_4_title": "享受你的桌面新伙伴！",
     "step_4_desc": "开启鼠标跟随、音乐播放器，或前往创建工具导入自己的 GIF 素材，打造专属角色。",
-    "dl_title": "✨ 立即下载",
+    "dl_title": "立即下载",
     "dl_sub": "从 GitHub Releases 获取最新稳定版本",
     "dl_btn_latest": "前往 Releases 下载",
     "dl_btn_history": "所有版本历史",
@@ -154,7 +154,7 @@ const LANG_BUNDLES = {
     "dl_meta": "通过 GitHub Releases 分发 · MIT License",
     "foot_feedback": "问题反馈",
     "foot_changelog": "更新日志",
-    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · Open Source on GitHub · はちみーをなめると〜"
+    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · はちみーをなめると〜"
   },
   "zh-TW": {
     "lang": "zh-TW",
@@ -169,7 +169,7 @@ const LANG_BUNDLES = {
     "hero_dl_btn": "立即下載",
     "hero_src_btn": "查看專案",
     "hero_version_loading": "正在取得最新版本…",
-    "feat_tag": "✨ 功能特色",
+    "feat_tag": "功能特色",
     "feat_title": "你的桌面，有它更有趣",
     "feat_lead": "Cutepetit 讓可愛的二次元角色住進你的電腦桌面，陪你工作、學習、放鬆。",
     "feat_1_name": "動態寵物精靈",
@@ -192,7 +192,7 @@ const LANG_BUNDLES = {
     "feat_9_desc": "同時管理多個寵物角色，隨時切換、刪除或新增，熱鬧非凡。",
     "feat_10_name": "LM Studio AI 對話",
     "feat_10_desc": "接入 LM Studio 作為本地 AI 代理，與寵物即時對話，還可自訂寵物個性，讓小可愛真正屬於你。",
-    "install_tag": "📦 安裝指南",
+    "install_tag": "安裝指南",
     "install_title": "幾步即可開始",
     "install_lead": "無需複雜設定，下載即用。",
     "step_1_title": "下載最新 Release",
@@ -203,7 +203,7 @@ const LANG_BUNDLES = {
     "step_3_desc": "程式啟動後寵物出現在桌面上，右鍵點擊寵物開啟選單，即可調整大小、速度、切換寵物等。",
     "step_4_title": "享受你的桌面新夥伴！",
     "step_4_desc": "開啟滑鼠跟隨、音樂播放器，或前往建立工具匯入自己的 GIF 素材，打造專屬角色。",
-    "dl_title": "✨ 立即下載",
+    "dl_title": "立即下載",
     "dl_sub": "從 GitHub Releases 取得最新穩定版本",
     "dl_btn_latest": "前往 Releases 下載",
     "dl_btn_history": "所有版本歷史",
@@ -213,7 +213,7 @@ const LANG_BUNDLES = {
     "dl_meta": "透過 GitHub Releases 發布 · MIT License",
     "foot_feedback": "問題回報",
     "foot_changelog": "更新日誌",
-    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · Open Source on GitHub · はちみーをなめると〜"
+    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · はちみーをなめると〜"
   },
   "ja": {
     "lang": "ja",
@@ -228,7 +228,7 @@ const LANG_BUNDLES = {
     "hero_dl_btn": "ダウンロード",
     "hero_src_btn": "プロジェクトを見る",
     "hero_version_loading": "最新バージョンを取得中…",
-    "feat_tag": "✨ 機能紹介",
+    "feat_tag": "機能紹介",
     "feat_title": "デスクトップが、もっと楽しくなる",
     "feat_lead": "Cutepetit は、可愛いアニメキャラクターをあなたのデスクトップに住まわせます。作業中も、勉強中も、いつもそばに。",
     "feat_1_name": "アニメーションペット",
@@ -251,7 +251,7 @@ const LANG_BUNDLES = {
     "feat_9_desc": "複数のペットキャラクターを同時に管理。切り替え・追加・削除が自由自在。",
     "feat_10_name": "LM Studio AI チャット",
     "feat_10_desc": "LM Studio をローカルAIプロキシとして接続。ペットとリアルタイムで会話でき、性格のカスタマイズも自在です。",
-    "install_tag": "📦 インストール",
+    "install_tag": "インストール",
     "install_title": "数ステップで始められます",
     "install_lead": "複雑な設定は不要。ダウンロードしてすぐ使えます。",
     "step_1_title": "最新リリースをダウンロード",
@@ -262,7 +262,7 @@ const LANG_BUNDLES = {
     "step_3_desc": "起動するとペットがデスクトップに現れます。右クリックでメニューを開き、サイズ・速度・ペットの切り替えなどを設定できます。",
     "step_4_title": "デスクトップの新しい仲間を楽しもう！",
     "step_4_desc": "マウス追従や音楽プレイヤーを有効にしたり、GIF素材を読み込んでオリジナルキャラを作りましょう。",
-    "dl_title": "✨ 今すぐダウンロード",
+    "dl_title": "今すぐダウンロード",
     "dl_sub": "GitHub Releases から最新の安定版を入手",
     "dl_btn_latest": "Releases からダウンロード",
     "dl_btn_history": "全リリース履歴",
@@ -272,7 +272,7 @@ const LANG_BUNDLES = {
     "dl_meta": "GitHub Releases で配布 · MIT License",
     "foot_feedback": "フィードバック",
     "foot_changelog": "更新履歴",
-    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · Open Source on GitHub · はちみーをなめると〜"
+    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · はちみーをなめると〜"
   },
   "fr": {
     "lang": "fr",
@@ -287,7 +287,7 @@ const LANG_BUNDLES = {
     "hero_dl_btn": "Télécharger",
     "hero_src_btn": "Voir le projet",
     "hero_version_loading": "Récupération de la dernière version…",
-    "feat_tag": "✨ Fonctionnalités",
+    "feat_tag": "Fonctionnalités",
     "feat_title": "Votre bureau, encore plus agréable",
     "feat_lead": "Cutepetit fait vivre des personnages anime sur votre bureau pour vous accompagner au travail, en études ou simplement pour vous détendre.",
     "feat_1_name": "Mascotte animée",
@@ -310,7 +310,7 @@ const LANG_BUNDLES = {
     "feat_9_desc": "Gérez plusieurs personnages simultanément — changez, ajoutez ou supprimez-les librement.",
     "feat_10_name": "Chat IA LM Studio",
     "feat_10_desc": "Connectez LM Studio comme proxy IA local — discutez avec votre mascotte et personnalisez sa personnalité pour en faire votre unique compagnon.",
-    "install_tag": "📦 Installation",
+    "install_tag": "Installation",
     "install_title": "Prêt en quelques étapes",
     "install_lead": "Aucune configuration complexe — téléchargez et lancez.",
     "step_1_title": "Télécharger le dernier Release",
@@ -321,7 +321,7 @@ const LANG_BUNDLES = {
     "step_3_desc": "Au lancement, la mascotte apparaît sur le bureau. Faites un clic droit pour ouvrir le menu et régler taille, vitesse, personnages, etc.",
     "step_4_title": "Profitez de votre nouveau compagnon !",
     "step_4_desc": "Activez le suivi de souris, le lecteur musical, ou importez vos GIF pour créer un personnage original.",
-    "dl_title": "✨ Télécharger maintenant",
+    "dl_title": "Télécharger maintenant",
     "dl_sub": "Obtenez la dernière version stable depuis GitHub Releases",
     "dl_btn_latest": "Télécharger depuis les Releases",
     "dl_btn_history": "Historique des versions",
@@ -331,7 +331,7 @@ const LANG_BUNDLES = {
     "dl_meta": "Distribué via GitHub Releases · Licence MIT",
     "foot_feedback": "Signaler un problème",
     "foot_changelog": "Journal des modifications",
-    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · Open Source on GitHub · はちみーをなめると〜"
+    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · はちみーをなめると〜"
   },
   "ko": {
     "lang": "ko",
@@ -346,7 +346,7 @@ const LANG_BUNDLES = {
     "hero_dl_btn": "지금 다운로드",
     "hero_src_btn": "프로젝트 보기",
     "hero_version_loading": "최신 버전을 가져오는 중…",
-    "feat_tag": "✨ 기능 소개",
+    "feat_tag": "기능 소개",
     "feat_title": "데스크톱이 더욱 즐거워집니다",
     "feat_lead": "Cutepetit는 귀여운 애니메이션 캐릭터를 당신의 데스크톱에 살게 합니다. 작업 중에도, 공부 중에도 항상 곁에.",
     "feat_1_name": "애니메이션 펫 스프라이트",
@@ -369,7 +369,7 @@ const LANG_BUNDLES = {
     "feat_9_desc": "여러 펫 캐릭터를 동시에 관리하세요. 자유롭게 전환, 추가, 삭제할 수 있습니다.",
     "feat_10_name": "LM Studio AI 채팅",
     "feat_10_desc": "LM Studio를 로컬 AI 프록시로 연결하여 펫과 실시간 대화를 나누고, 펫의 성격을 자유롭게 커스터마이징해 나만의 동반자를 만들어보세요.",
-    "install_tag": "📦 설치 가이드",
+    "install_tag": "설치 가이드",
     "install_title": "몇 단계로 시작하세요",
     "install_lead": "복잡한 설정 없이 다운로드하고 바로 실행하세요.",
     "step_1_title": "최신 릴리즈 다운로드",
@@ -380,7 +380,7 @@ const LANG_BUNDLES = {
     "step_3_desc": "실행 후 펫이 데스크톱에 나타납니다. 오른쪽 클릭으로 메뉴를 열어 크기, 속도, 펫 전환 등을 설정하세요.",
     "step_4_title": "새로운 데스크톱 친구를 즐겨보세요!",
     "step_4_desc": "마우스 추적, 음악 플레이어를 활성화하거나 GIF 소재를 불러와 나만의 캐릭터를 만들어보세요.",
-    "dl_title": "✨ 지금 다운로드",
+    "dl_title": "지금 다운로드",
     "dl_sub": "GitHub Releases에서 최신 안정 버전을 받아보세요",
     "dl_btn_latest": "Releases에서 다운로드",
     "dl_btn_history": "전체 릴리즈 기록",
@@ -390,7 +390,7 @@ const LANG_BUNDLES = {
     "dl_meta": "GitHub Releases를 통해 배포 · MIT License",
     "foot_feedback": "문제 제보",
     "foot_changelog": "변경 로그",
-    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · Open Source on GitHub · はちみーをなめると〜"
+    "foot_copy": "Copyright © 2026 Edward. All Rights Reserved. · はちみーをなめると〜"
   }
 };
 
